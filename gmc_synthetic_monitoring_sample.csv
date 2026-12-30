@@ -1,0 +1,25 @@
+record_id,timestamp_utc,station_id,domain,parameter,value,unit,epa_limit,status,source_file,notes
+REC-001,2027-01-04T08:00:00Z,AQ-01,air_quality,PM10,48.2,ug/m3,70.0,COMPLIANT,air_logger_week1.csv,Normal morning baseline
+REC-002,2027-01-04T08:00:00Z,AQ-01,air_quality,PM2.5,21.5,ug/m3,35.0,COMPLIANT,air_logger_week1.csv,Normal morning baseline
+REC-003,2027-01-05T14:00:00Z,AQ-02,air_quality,PM10,84.6,ug/m3,70.0,EXCEEDANCE,air_logger_week1.csv,North Haul Road dry afternoon spike
+REC-004,2027-01-05T14:00:00Z,AQ-02,air_quality,PM2.5,31.8,ug/m3,35.0,ANOMALY_WARN,air_logger_week1.csv,Rising trend correlated with wind speed
+REC-005,2027-01-06T08:00:00Z,AQ-02,air_quality,PM10,55.0,ug/m3,70.0,COMPLIANT,air_logger_week1.csv,Post dust-suppression reading
+REC-006,2027-01-06T08:00:00Z,AQ-03,air_quality,PM10,41.3,ug/m3,70.0,COMPLIANT,air_logger_week1.csv,Community boundary monitor
+REC-007,2027-01-04T10:30:00Z,NS-01,noise,LAeq_Day,64.2,dB(A),70.0,COMPLIANT,noise_meter_jan.xlsx,Crusher perimeter daytime
+REC-008,2027-01-04T23:00:00Z,NS-01,noise,LAeq_Night,56.8,dB(A),60.0,COMPLIANT,noise_meter_jan.xlsx,Crusher perimeter nighttime
+REC-009,2027-01-05T11:00:00Z,NS-02,noise,LAeq_Day,67.5,dB(A),70.0,COMPLIANT,noise_meter_jan.xlsx,Haul road junction daytime
+REC-010,2027-01-05T23:30:00Z,NS-02,noise,LAeq_Night,54.1,dB(A),60.0,COMPLIANT,noise_meter_jan.xlsx,Haul road junction nighttime
+REC-011,2027-01-06T12:00:00Z,NS-03,noise,LAeq_Day,58.9,dB(A),70.0,COMPLIANT,noise_meter_jan.xlsx,Admin block reference point
+REC-012,2027-01-04T09:15:00Z,WQ-01,water_quality,pH,7.2,pH,6.0-9.0,COMPLIANT,lab_water_report_jan.pdf,Discharge Point A lab analysis
+REC-013,2027-01-04T09:15:00Z,WQ-01,water_quality,Turbidity,34.0,NTU,75.0,COMPLIANT,lab_water_report_jan.pdf,Discharge Point A lab analysis
+REC-014,2027-01-05T16:20:00Z,WQ-02,water_quality,Turbidity,88.4,NTU,75.0,EXCEEDANCE,lab_water_report_jan.pdf,Discharge Point B post-rainfall runoff
+REC-015,2027-01-05T16:20:00Z,WQ-02,water_quality,TSS,46.5,mg/L,50.0,ANOMALY_WARN,lab_water_report_jan.pdf,Approaching statutory TSS ceiling
+REC-016,2027-01-05T16:20:00Z,WQ-02,water_quality,Manganese_Mn,0.62,mg/L,1.0,COMPLIANT,lab_water_report_jan.pdf,Within GS 1212 effluent limit
+REC-017,2027-01-06T09:00:00Z,WQ-01,water_quality,pH,7.4,pH,6.0-9.0,COMPLIANT,lab_water_report_jan.pdf,Routine follow-up sample
+REC-018,2027-01-05T13:45:00Z,BV-02,blast_vibration,PPV,5.6,mm/s,2.0,EXCEEDANCE,blast_seismograph_log.xlsx,South Community Monitor peak event
+REC-019,2027-01-05T13:45:00Z,BV-02,blast_vibration,Air_Overpressure,112.4,dB(L),117.0,COMPLIANT,blast_seismograph_log.xlsx,Within L.I. 2177 airblast limit
+REC-020,2027-01-06T13:30:00Z,BV-01,blast_vibration,PPV,1.4,mm/s,2.0,COMPLIANT,blast_seismograph_log.xlsx,Pit rim blast monitor
+REC-021,2027-01-06T13:30:00Z,BV-01,blast_vibration,Air_Overpressure,108.0,dB(L),117.0,COMPLIANT,blast_seismograph_log.xlsx,Pit rim blast monitor
+REC-022,2027-01-05T14:00:00Z,MET-01,meteorology,Wind_Speed,18.4,km/h,N/A,RECORDED,weather_station_export.csv,NE wind during AQ-02 dust spike
+REC-023,2027-01-06T08:00:00Z,MET-01,meteorology,Wind_Speed,,km/h,N/A,VALIDATION_FLAG,weather_station_export.csv,Missing sensor value flagged for review
+REC-024,2027-01-05T15:00:00Z,MET-01,meteorology,Rainfall,24.5,mm,N/A,RECORDED,weather_station_export.csv,Heavy rainfall prior to WQ-02 turbidity spike
